@@ -1,0 +1,75 @@
+{
+  "modo": "ajuste_fino_completo",
+  "modelo": "vit_small_patch16_224",
+  "lr": 1e-05,
+  "lote": 16,
+  "mejor_exactitud_val": 0.9653333333333334,
+  "exactitud_test": 0.944,
+  "f1_macro_test": 0.9441198882397766,
+  "historial": [
+    {
+      "epoca": 1,
+      "perdida_train": 0.18338269050682293,
+      "perdida_train_opt": 0.38299069100150873,
+      "perdida_val": 0.1874853962659836,
+      "exactitud_train": 0.9345882352941176,
+      "exactitud_val": 0.9386666666666666
+    },
+    {
+      "epoca": 2,
+      "perdida_train": 0.09165367759209053,
+      "perdida_train_opt": 0.1561574512559409,
+      "perdida_val": 0.132917469839255,
+      "exactitud_train": 0.9692549019607843,
+      "exactitud_val": 0.9573333333333334
+    },
+    {
+      "epoca": 3,
+      "perdida_train": 0.05527516960644839,
+      "perdida_train_opt": 0.09605101291758611,
+      "perdida_val": 0.11497102535764377,
+      "exactitud_train": 0.9855686274509804,
+      "exactitud_val": 0.952
+    },
+    {
+      "epoca": 4,
+      "perdida_train": 0.030323909520080277,
+      "perdida_train_opt": 0.060750079851122754,
+      "perdida_val": 0.11231256351123253,
+      "exactitud_train": 0.9943529411764706,
+      "exactitud_val": 0.9546666666666667
+    },
+    {
+      "epoca": 5,
+      "perdida_train": 0.01989191325943844,
+      "perdida_train_opt": 0.04120140408910811,
+      "perdida_val": 0.09942790676156679,
+      "exactitud_train": 0.995764705882353,
+      "exactitud_val": 0.9653333333333334
+    },
+    {
+      "epoca": 6,
+      "perdida_train": 0.013560235074082133,
+      "perdida_train_opt": 0.03255931349580779,
+      "perdida_val": 0.10016019821166992,
+      "exactitud_train": 0.9982745098039215,
+      "exactitud_val": 0.9626666666666667
+    },
+    {
+      "epoca": 7,
+      "perdida_train": 0.010728212744910636,
+      "perdida_train_opt": 0.01881063431282254,
+      "perdida_val": 0.11376757894332211,
+      "exactitud_train": 0.9987450980392157,
+      "exactitud_val": 0.9626666666666667
+    },
+    {
+      "epoca": 8,
+      "perdida_train": 0.010288364424863283,
+      "perdida_train_opt": 0.017989689480951605,
+      "perdida_val": 0.11614647850828866,
+      "exactitud_train": 0.9984313725490196,
+      "exactitud_val": 0.96
+    }
+  ]
+}

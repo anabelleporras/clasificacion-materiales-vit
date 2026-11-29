@@ -1,0 +1,59 @@
+{
+  "modo": "ajuste_fino_completo",
+  "modelo": "vit_small_patch16_224",
+  "lr": 1e-05,
+  "lote": 16,
+  "mejor_exactitud_val": 0.9653333333333334,
+  "exactitud_test": 0.936,
+  "f1_macro_test": 0.9360075864580124,
+  "historial": [
+    {
+      "epoca": 1,
+      "perdida_train": 0.1900969554963065,
+      "perdida_train_opt": 0.406939970035179,
+      "perdida_val": 0.22040343274672827,
+      "exactitud_train": 0.9353725490196079,
+      "exactitud_val": 0.928
+    },
+    {
+      "epoca": 2,
+      "perdida_train": 0.09024589930094924,
+      "perdida_train_opt": 0.1653915076992091,
+      "perdida_val": 0.14849308959643046,
+      "exactitud_train": 0.9716078431372549,
+      "exactitud_val": 0.9466666666666667
+    },
+    {
+      "epoca": 3,
+      "perdida_train": 0.054200480777551144,
+      "perdida_train_opt": 0.09390874947636735,
+      "perdida_val": 0.11933851465582848,
+      "exactitud_train": 0.9863529411764705,
+      "exactitud_val": 0.9653333333333334
+    },
+    {
+      "epoca": 4,
+      "perdida_train": 0.03478890231700943,
+      "perdida_train_opt": 0.06134331152748828,
+      "perdida_val": 0.11593268969841301,
+      "exactitud_train": 0.991686274509804,
+      "exactitud_val": 0.9653333333333334
+    },
+    {
+      "epoca": 5,
+      "perdida_train": 0.019713382260326078,
+      "perdida_train_opt": 0.04258518987368135,
+      "perdida_val": 0.1117769426094989,
+      "exactitud_train": 0.9968627450980392,
+      "exactitud_val": 0.9626666666666667
+    },
+    {
+      "epoca": 6,
+      "perdida_train": 0.016773936254282792,
+      "perdida_train_opt": 0.02755558608406607,
+      "perdida_val": 0.12353029750660062,
+      "exactitud_train": 0.9968627450980392,
+      "exactitud_val": 0.9626666666666667
+    }
+  ]
+}

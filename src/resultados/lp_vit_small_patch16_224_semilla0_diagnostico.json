@@ -1,0 +1,48 @@
+{
+  "modelo": "vit_small_patch16_224",
+  "semilla": 0,
+  "C_elegido": 0.001,
+  "exactitud_val": 0.8693333333333333,
+  "barrido_c": [
+    {
+      "perdida_train": 0.33172863721847534,
+      "perdida_val": 0.3545929789543152,
+      "exactitud_train": 0.8837647058823529,
+      "exactitud_val": 0.8693333333333333,
+      "C": 0.001,
+      "convergio": true
+    },
+    {
+      "perdida_train": 0.2678542733192444,
+      "perdida_val": 0.3438560664653778,
+      "exactitud_train": 0.9019607843137255,
+      "exactitud_val": 0.8426666666666667,
+      "C": 0.01,
+      "convergio": true
+    },
+    {
+      "perdida_train": 0.24441547691822052,
+      "perdida_val": 0.40234053134918213,
+      "exactitud_train": 0.907921568627451,
+      "exactitud_val": 0.8453333333333334,
+      "C": 0.1,
+      "convergio": true
+    },
+    {
+      "perdida_train": 0.2399461716413498,
+      "perdida_val": 0.4710913896560669,
+      "exactitud_train": 0.9090196078431373,
+      "exactitud_val": 0.8426666666666667,
+      "C": 1.0,
+      "convergio": true
+    },
+    {
+      "perdida_train": 0.23970262706279755,
+      "perdida_val": 0.49434390664100647,
+      "exactitud_train": 0.9085490196078432,
+      "exactitud_val": 0.84,
+      "C": 10.0,
+      "convergio": true
+    }
+  ]
+}

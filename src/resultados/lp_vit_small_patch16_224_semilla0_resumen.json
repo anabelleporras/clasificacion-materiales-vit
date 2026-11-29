@@ -1,0 +1,8 @@
+{
+  "modo": "linear_probing",
+  "modelo": "vit_small_patch16_224",
+  "C": 0.001,
+  "exactitud_val": 0.8693333333333333,
+  "exactitud_test": 0.8613333333333333,
+  "f1_macro_test": 0.8614713964780295
+}
